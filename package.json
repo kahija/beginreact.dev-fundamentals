@@ -9,12 +9,12 @@
     "preview": "vite preview"
   },
   "devDependencies": {
-    "eslint": "^8.23.0",
-    "eslint-plugin-react-hooks": "^4.6.0",
-    "prettier": "^2.7.1",
-    "vite": "^3.0.0"
+    "eslint": "^9.37.0",
+    "eslint-plugin-react-hooks": "^6.1.1",
+    "prettier": "^3.6.2",
+    "vite": "^7.1.9"
   },
   "dependencies": {
-    "vite-plugin-handlebars": "^1.6.0"
+    "vite-plugin-handlebars": "^2.0.0"
   }
 }

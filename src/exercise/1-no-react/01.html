@@ -1,21 +1,56 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     {{> head}}
   </head>
   <body>
     <!-- 🦁 crée une div avec l'id "root" -->
+    <div id="root"><div>
     <!-- ℹ️ presque toutes les app React ont une "root".
          C'est le premier nœud de notre arbre. -->
   </body>
 
   <script>
     // 🦁 crée une div
+    const divButton = document.createElement('div');
 
     // 🦁 ajoute le text "Hello 👋" dedans
-
+    divButton.innerText = 'Hello 👋';
     // 🦁 récupère l'élément "root"
-
+    const root = document.querySelector('#root');
     // 🦁 ajoute la div dans l'élément "root"
+    root.appendChild(divButton);
+
+    divButton.addEventListener('click', () => {
+      alert('Tu as cliqué sur Hello !');
+    });
+    const Counter = (initialValue) => {
+      const button = document.createElement('button'); // 🦁 remplace "" par la création d'un bouton
+      // 🦁 Ajout du text
+      button.innerText = initialValue;
+      // 🦁 Ajout de l'event
+      button.addEventListener('click', () => {
+        initialValue++;
+        button.innerText = initialValue;
+      });
+      
+      return button;
+    };
+    root.appendChild(Counter(0));
+    root.appendChild(Counter(0));
+    root.appendChild(Counter(10));
+   
+
+    const fruits = ['banana', 'apple', 'strawberry'];
+    const fruitsUL = document.createElement('ul');
+
+
+    fruits.map((fruit, index) => {
+      const li = document.createElement('li');
+      li.innerText = fruit;
+      fruitsUL.appendChild(li);
+    });
+    root.appendChild(fruitsUL);
+
   </script>
 </html>
